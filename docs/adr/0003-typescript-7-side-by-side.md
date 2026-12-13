@@ -16,3 +16,7 @@ Renovate proposed `typescript@7`, but typescript-eslint still needs the TypeScri
 
 - `tsc --version` reports 7.x; `tsc6 --version` reports 6.x; `require('typescript').version` is 6.x.
 - When typescript-eslint supports the TS 7.1 API, collapse back to a single `typescript` dependency.
+
+## Related: merge gate name
+
+The `require-ci-clean-build` ruleset requires a Check Run named `renovate-verify`. aube-lock publishes that on `renovate/**` pushes; `.github/workflows/ci-cd.yml` publishes the same name for other pull requests after CI is green so non-Renovate PRs can auto-merge.
