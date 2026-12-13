@@ -1,4 +1,11 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["github>johnsyweb/renovate-config"]
+  "extends": ["github>johnsyweb/renovate-config"],
+  "packageRules": [
+    {
+      "description": "typescript is aliased to @typescript/typescript6 for eslint; bump the compiler via @typescript/native",
+      "matchPackageNames": ["typescript"],
+      "enabled": false
+    }
+  ]
 }
