@@ -13,7 +13,7 @@ Dependabot does not refresh `aube-lock.yaml`, so a companion workflow would have
 3. **Renovate membership** is declared in [johnsyweb/github-infra](https://github.com/johnsyweb/github-infra).
 4. **Atomic cutover** — `.github/dependabot.yml` and `.github/workflows/dependabot-auto-merge.yml` are removed in the same change that adds Renovate.
 5. **Cooling** — Renovate `minimumReleaseAge: 7 days`; aube `minimumReleaseAge: 10080` (minutes).
-6. **Automerge** — `platformAutomerge` is false in the shared preset, so Renovate itself merges once every check is green.
+6. **Automerge** — `platformAutomerge` is true in the shared preset; GitHub merges once the `require-ci-clean-build` ruleset checks (including `renovate-verify`) are green.
 7. **Commits** — Conventional Commits, `chore(deps): …`.
 8. **Local** — `mise run update-deps` runs `aube outdated`, then `aube update` (within `package.json` ranges).
 
