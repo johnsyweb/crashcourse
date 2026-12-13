@@ -51,6 +51,7 @@ Renovate does not update `aube-lock.yaml`, so the **aube-lock** workflow (`.gith
 
 - [ADR 0001: aube with paranoid mode](docs/adr/0001-aube-paranoid-package-manager.md)
 - [ADR 0002: Renovate for dependency updates](docs/adr/0002-renovate-for-dependency-updates.md)
+- [ADR 0003: TypeScript 7 beside typescript-eslint](docs/adr/0003-typescript-7-side-by-side.md)
 
 ## Contributing
 
