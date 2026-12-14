@@ -21,7 +21,7 @@ importers:
         version: 5.12.1
       fit-file-parser:
         specifier: ^6.2.10
-        version: 6.2.10
+        version: 6.2.11
       jszip:
         specifier: ^3.10.2
         version: 3.10.2
@@ -2589,8 +2589,8 @@ packages:
     resolution: {integrity: sha512-78/PXT1wlLLDgTzDs7sjq9hzz0vXD+zn+7wypEe4fXQxCmdmqfGsEPQxmiCSQI3ajFV91bVSsvNtrJRiW6nGng==}
     engines: {node: '>=10'}
 
-  fit-file-parser@6.2.10:
-    resolution: {integrity: sha512-BCitfBTjI8WFgk2hOMtwNkACSHhUxYADVzPVIn5HzIXMuNLZy/TaLZsyrZY1eoPyOEqAAf2bOju7zMm/3WZ2mQ==}
+  fit-file-parser@6.2.11:
+    resolution: {integrity: sha512-ZRQWPbU1zPcZodm8JIsNksfX5MMgQNIlCLkOgJOrr4nl/891+gohN+Be5n6s/TwsJ+RCNB/SC3VHNSFio5xF1w==}
 
   flat-cache@6.1.23:
     resolution: {integrity: sha512-f++BY9pTk+983xK1FLzlLpmM0i0z+jHmx3QESGkURMXujQZz1k5wzwX6hjnQ8goaD0B+sYnDK1yZ6MTyZfUaqA==}
@@ -2964,8 +2964,8 @@ packages:
   js-tokens@4.0.0:
     resolution: {integrity: sha512-RdJUflcE3cUzKiMqQgsCu06FPu9UdIJO0beYbPhHN4k6apgJtifcoCtT9bcxOpYBtpD2kCM6Sbzg4CausW/PKQ==}
 
-  js-yaml@5.5.0:
-    resolution: {integrity: sha512-paNr4LFIFPjeeSmwNYdrb8FafLLG/Cr2Af3GjbsHJ5CxIjH4r0c2emlmRdAtpPAieP1gRVzk6buBbVP5gBMGAg==}
+  js-yaml@5.5.1:
+    resolution: {integrity: sha512-yGfcrUmqLe9gF2XWYmoS05HHltnn8w+OW/F7EYBUXXTnqTRjOcliEcSQ/K4joI5ioKhwkAemxHAnxMNuwT5JLg==}
     hasBin: true
 
   jsdom@26.1.0:
@@ -4170,9 +4170,19 @@ snapshots:
       '@babel/core': 7.29.17
       '@babel/helper-plugin-utils': 7.29.17
 
+  '@babel/plugin-syntax-async-generators@7.8.4(@babel/core@8.1.5)':
+    dependencies:
+      '@babel/core': 8.1.5
+      '@babel/helper-plugin-utils': 7.29.17
+
   '@babel/plugin-syntax-bigint@7.8.3(@babel/core@7.29.17)':
     dependencies:
       '@babel/core': 7.29.17
+      '@babel/helper-plugin-utils': 7.29.17
+
+  '@babel/plugin-syntax-bigint@7.8.3(@babel/core@8.1.5)':
+    dependencies:
+      '@babel/core': 8.1.5
       '@babel/helper-plugin-utils': 7.29.17
 
   '@babel/plugin-syntax-class-properties@7.12.13(@babel/core@7.29.17)':
@@ -4180,9 +4190,19 @@ snapshots:
       '@babel/core': 7.29.17
       '@babel/helper-plugin-utils': 7.29.17
 
+  '@babel/plugin-syntax-class-properties@7.12.13(@babel/core@8.1.5)':
+    dependencies:
+      '@babel/core': 8.1.5
+      '@babel/helper-plugin-utils': 7.29.17
+
   '@babel/plugin-syntax-class-static-block@7.14.5(@babel/core@7.29.17)':
     dependencies:
       '@babel/core': 7.29.17
+      '@babel/helper-plugin-utils': 7.29.17
+
+  '@babel/plugin-syntax-class-static-block@7.14.5(@babel/core@8.1.5)':
+    dependencies:
+      '@babel/core': 8.1.5
       '@babel/helper-plugin-utils': 7.29.17
 
   '@babel/plugin-syntax-import-attributes@7.29.7(@babel/core@7.29.17)':
@@ -4190,14 +4210,29 @@ snapshots:
       '@babel/core': 7.29.17
       '@babel/helper-plugin-utils': 7.29.17
 
+  '@babel/plugin-syntax-import-attributes@7.29.7(@babel/core@8.1.5)':
+    dependencies:
+      '@babel/core': 8.1.5
+      '@babel/helper-plugin-utils': 7.29.17
+
   '@babel/plugin-syntax-import-meta@7.10.4(@babel/core@7.29.17)':
     dependencies:
       '@babel/core': 7.29.17
       '@babel/helper-plugin-utils': 7.29.17
 
+  '@babel/plugin-syntax-import-meta@7.10.4(@babel/core@8.1.5)':
+    dependencies:
+      '@babel/core': 8.1.5
+      '@babel/helper-plugin-utils': 7.29.17
+
   '@babel/plugin-syntax-json-strings@7.8.3(@babel/core@7.29.17)':
     dependencies:
       '@babel/core': 7.29.17
+      '@babel/helper-plugin-utils': 7.29.17
+
+  '@babel/plugin-syntax-json-strings@7.8.3(@babel/core@8.1.5)':
+    dependencies:
+      '@babel/core': 8.1.5
       '@babel/helper-plugin-utils': 7.29.17
 
   '@babel/plugin-syntax-jsx@7.29.17(@babel/core@7.29.17)':
@@ -4215,9 +4250,19 @@ snapshots:
       '@babel/core': 7.29.17
       '@babel/helper-plugin-utils': 7.29.17
 
+  '@babel/plugin-syntax-logical-assignment-operators@7.10.4(@babel/core@8.1.5)':
+    dependencies:
+      '@babel/core': 8.1.5
+      '@babel/helper-plugin-utils': 7.29.17
+
   '@babel/plugin-syntax-nullish-coalescing-operator@7.8.3(@babel/core@7.29.17)':
     dependencies:
       '@babel/core': 7.29.17
+      '@babel/helper-plugin-utils': 7.29.17
+
+  '@babel/plugin-syntax-nullish-coalescing-operator@7.8.3(@babel/core@8.1.5)':
+    dependencies:
+      '@babel/core': 8.1.5
       '@babel/helper-plugin-utils': 7.29.17
 
   '@babel/plugin-syntax-numeric-separator@7.10.4(@babel/core@7.29.17)':
@@ -4225,9 +4270,19 @@ snapshots:
       '@babel/core': 7.29.17
       '@babel/helper-plugin-utils': 7.29.17
 
+  '@babel/plugin-syntax-numeric-separator@7.10.4(@babel/core@8.1.5)':
+    dependencies:
+      '@babel/core': 8.1.5
+      '@babel/helper-plugin-utils': 7.29.17
+
   '@babel/plugin-syntax-object-rest-spread@7.8.3(@babel/core@7.29.17)':
     dependencies:
       '@babel/core': 7.29.17
+      '@babel/helper-plugin-utils': 7.29.17
+
+  '@babel/plugin-syntax-object-rest-spread@7.8.3(@babel/core@8.1.5)':
+    dependencies:
+      '@babel/core': 8.1.5
       '@babel/helper-plugin-utils': 7.29.17
 
   '@babel/plugin-syntax-optional-catch-binding@7.8.3(@babel/core@7.29.17)':
@@ -4235,9 +4290,19 @@ snapshots:
       '@babel/core': 7.29.17
       '@babel/helper-plugin-utils': 7.29.17
 
+  '@babel/plugin-syntax-optional-catch-binding@7.8.3(@babel/core@8.1.5)':
+    dependencies:
+      '@babel/core': 8.1.5
+      '@babel/helper-plugin-utils': 7.29.17
+
   '@babel/plugin-syntax-optional-chaining@7.8.3(@babel/core@7.29.17)':
     dependencies:
       '@babel/core': 7.29.17
+      '@babel/helper-plugin-utils': 7.29.17
+
+  '@babel/plugin-syntax-optional-chaining@7.8.3(@babel/core@8.1.5)':
+    dependencies:
+      '@babel/core': 8.1.5
       '@babel/helper-plugin-utils': 7.29.17
 
   '@babel/plugin-syntax-private-property-in-object@7.14.5(@babel/core@7.29.17)':
@@ -4245,9 +4310,19 @@ snapshots:
       '@babel/core': 7.29.17
       '@babel/helper-plugin-utils': 7.29.17
 
+  '@babel/plugin-syntax-private-property-in-object@7.14.5(@babel/core@8.1.5)':
+    dependencies:
+      '@babel/core': 8.1.5
+      '@babel/helper-plugin-utils': 7.29.17
+
   '@babel/plugin-syntax-top-level-await@7.14.5(@babel/core@7.29.17)':
     dependencies:
       '@babel/core': 7.29.17
+      '@babel/helper-plugin-utils': 7.29.17
+
+  '@babel/plugin-syntax-top-level-await@7.14.5(@babel/core@8.1.5)':
+    dependencies:
+      '@babel/core': 8.1.5
       '@babel/helper-plugin-utils': 7.29.17
 
   '@babel/plugin-syntax-typescript@7.29.17(@babel/core@7.29.17)':
@@ -4830,7 +4905,7 @@ snapshots:
       camelcase: 5.3.1
       find-up: 4.1.0
       get-package-type: 0.1.0
-      js-yaml: 5.5.0
+      js-yaml: 5.5.1
       resolve-from: 5.0.0
 
   '@istanbuljs/schema@0.1.6': {}
@@ -6850,21 +6925,21 @@ snapshots:
   babel-preset-current-node-syntax@1.2.0(@babel/core@8.1.5):
     dependencies:
       '@babel/core': 8.1.5
-      '@babel/plugin-syntax-async-generators': 7.8.4(@babel/core@7.29.17)
-      '@babel/plugin-syntax-bigint': 7.8.3(@babel/core@7.29.17)
-      '@babel/plugin-syntax-class-properties': 7.12.13(@babel/core@7.29.17)
-      '@babel/plugin-syntax-class-static-block': 7.14.5(@babel/core@7.29.17)
-      '@babel/plugin-syntax-import-attributes': 7.29.7(@babel/core@7.29.17)
-      '@babel/plugin-syntax-import-meta': 7.10.4(@babel/core@7.29.17)
-      '@babel/plugin-syntax-json-strings': 7.8.3(@babel/core@7.29.17)
-      '@babel/plugin-syntax-logical-assignment-operators': 7.10.4(@babel/core@7.29.17)
-      '@babel/plugin-syntax-nullish-coalescing-operator': 7.8.3(@babel/core@7.29.17)
-      '@babel/plugin-syntax-numeric-separator': 7.10.4(@babel/core@7.29.17)
-      '@babel/plugin-syntax-object-rest-spread': 7.8.3(@babel/core@7.29.17)
-      '@babel/plugin-syntax-optional-catch-binding': 7.8.3(@babel/core@7.29.17)
-      '@babel/plugin-syntax-optional-chaining': 7.8.3(@babel/core@7.29.17)
-      '@babel/plugin-syntax-private-property-in-object': 7.14.5(@babel/core@7.29.17)
-      '@babel/plugin-syntax-top-level-await': 7.14.5(@babel/core@7.29.17)
+      '@babel/plugin-syntax-async-generators': 7.8.4(@babel/core@8.1.5)
+      '@babel/plugin-syntax-bigint': 7.8.3(@babel/core@8.1.5)
+      '@babel/plugin-syntax-class-properties': 7.12.13(@babel/core@8.1.5)
+      '@babel/plugin-syntax-class-static-block': 7.14.5(@babel/core@8.1.5)
+      '@babel/plugin-syntax-import-attributes': 7.29.7(@babel/core@8.1.5)
+      '@babel/plugin-syntax-import-meta': 7.10.4(@babel/core@8.1.5)
+      '@babel/plugin-syntax-json-strings': 7.8.3(@babel/core@8.1.5)
+      '@babel/plugin-syntax-logical-assignment-operators': 7.10.4(@babel/core@8.1.5)
+      '@babel/plugin-syntax-nullish-coalescing-operator': 7.8.3(@babel/core@8.1.5)
+      '@babel/plugin-syntax-numeric-separator': 7.10.4(@babel/core@8.1.5)
+      '@babel/plugin-syntax-object-rest-spread': 7.8.3(@babel/core@8.1.5)
+      '@babel/plugin-syntax-optional-catch-binding': 7.8.3(@babel/core@8.1.5)
+      '@babel/plugin-syntax-optional-chaining': 7.8.3(@babel/core@8.1.5)
+      '@babel/plugin-syntax-private-property-in-object': 7.14.5(@babel/core@8.1.5)
+      '@babel/plugin-syntax-top-level-await': 7.14.5(@babel/core@8.1.5)
 
   babel-preset-jest@30.5.0(@babel/core@7.29.17):
     dependencies:
@@ -7224,7 +7299,7 @@ snapshots:
       locate-path: 6.0.0
       path-exists: 4.0.0
 
-  fit-file-parser@6.2.10:
+  fit-file-parser@6.2.11:
     dependencies:
       buffer: 6.0.3
 
@@ -7765,7 +7840,7 @@ snapshots:
 
   js-tokens@4.0.0: {}
 
-  js-yaml@5.5.0:
+  js-yaml@5.5.1:
     dependencies:
       argparse: 3.0.4
 
