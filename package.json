@@ -19,7 +19,7 @@
   "dependencies": {
     "@turf/turf": "^7.5.1",
     "fast-xml-parser": "^5.12.1",
-    "fit-file-parser": "^6.2.10",
+    "fit-file-parser": "^7.0.0",
     "jszip": "^3.10.2",
     "leaflet": "^1.9.4",
     "react": "^19.3.1",
