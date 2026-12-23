@@ -254,3 +254,7 @@ Contains static assets such as icons for markers used in the map visualization.
 ## Licence
 
 MIT
+
+## Dependency audit
+
+Dependencies are audited on every pull request and push to `main`, and weekly by the [`aube-audit`](.github/workflows/aube-audit.yml) workflow.
