@@ -4,7 +4,7 @@ PUPPETEER_SKIP_DOWNLOAD = "true"
 _.file = ".env"
 
 [tools]
-node = "26.15.0"
+node = "26.15.1"
 aube = "2.12.1"
 hk = "latest"
 
