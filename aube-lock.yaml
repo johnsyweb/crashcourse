@@ -2424,8 +2424,8 @@ packages:
   earcut@2.2.4:
     resolution: {integrity: sha512-/pjZsA1b4RPHbeWZQn66SWS8nZZWLQQ23oE3Eam7aroEFGEvwKAsJfZ9ytiEMycfzXWpca4FA9QIOehf7PocBQ==}
 
-  electron-to-chromium@1.5.510:
-    resolution: {integrity: sha512-v+4S/htY4lE6iVOmTR1aA+gi4K8GpZBwRD079gBMSqq1CdNzUcYSr4jzNjoAzRWpZCEMg+zUsPNHA8Xdts6e1A==}
+  electron-to-chromium@1.5.511:
+    resolution: {integrity: sha512-QNtMvwPwR+V6o22/rK59BeKI7BQSElZysdRb1jZUEYBMZ1B+5dGm2fVU2u0t0tyteFsu9oVTI41/M37GQpAWcA==}
 
   emittery@0.13.1:
     resolution: {integrity: sha512-DeWwawk6r5yR9jFgnDKYt4sLS0LmHJJi3ZOnb5/JdbYwj3nW+FxQnHIjhBKz8YLC7oRNPVM9NQ47I3CVx34eqQ==}
@@ -6883,7 +6883,7 @@ snapshots:
     dependencies:
       baseline-browser-mapping: 2.11.44
       caniuse-lite: 1.0.30001834
-      electron-to-chromium: 1.5.510
+      electron-to-chromium: 1.5.511
       node-releases: 2.0.69
       update-browserslist-db: 1.4.0(browserslist@4.29.6)
 
@@ -7028,7 +7028,7 @@ snapshots:
 
   earcut@2.2.4: {}
 
-  electron-to-chromium@1.5.510: {}
+  electron-to-chromium@1.5.511: {}
 
   emittery@0.13.1: {}
 
