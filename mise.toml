@@ -5,7 +5,7 @@ _.file = ".env"
 
 [tools]
 node = "26.15.1"
-aube = "2.12.1"
+aube = "2.13.0"
 hk = "latest"
 
 [settings]
