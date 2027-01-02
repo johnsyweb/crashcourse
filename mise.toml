@@ -6,7 +6,8 @@ _.file = ".env"
 [tools]
 node = "26.15.1"
 aube = "2.13.0"
-hk = "latest"
+# TODO: unpin hk and restore "latest" once mise accepts packslips signed from main.
+hk = "2.19.0"
 
 [settings]
 npm.package_manager = "aube"
@@ -34,6 +35,10 @@ run = "./script/cibuild"
 [tasks.audit]
 description = "Audit dependencies for fixable advisories"
 run = "./script/audit"
+
+[tasks.todos]
+description = "Fail on TODOs older than the release-age window"
+run = "./script/todos"
 
 [tasks.update-deps]
 description = "Show outdated packages, then update within package.json ranges"

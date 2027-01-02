@@ -39,11 +39,13 @@ To set up the development environment:
 
 4. Open your browser and navigate to the provided local development URL.
 
-Run checks locally with `mise run check` (or `mise run cibuild` for the same steps as CI). Git hooks are managed by hk; `mise run setup` runs `hk install --mise`. Within-range dependency bumps: `mise run update-deps`.
+Run checks locally with `mise run check` (or `mise run cibuild` for the same steps as CI). Git hooks are managed by hk; `mise run setup` runs `hk install --mise`. Within-range dependency bumps: `mise run update-deps`. `mise run todos` fails when a `TODO` is more than seven days old; it needs [Docker](https://docs.docker.com/get-docker/) and the full git history.
 
 ## Continuous integration and dependencies
 
 GitHub Actions (`.github/workflows/ci-cd.yml`) runs format, lint, typecheck, and tests on pull requests, then builds and deploys `dist/` to GitHub Pages on `main`.
+
+hk is pinned to 2.19.0 because mise currently rejects the 2.20.0 packslip, which is signed from `main` rather than a version tag. That pin, and the matching Renovate hold, are marked with a `TODO`. [glyptodont](https://github.com/johnsyweb/glyptodont) fails CI and `mise run cibuild` once a `TODO` is more than seven days old, so the pin is removed after mise can install current hk.
 
 Dependency updates are handled by [Renovate](https://docs.renovatebot.com/) using the shared [johnsyweb/renovate-config](https://github.com/johnsyweb/renovate-config) preset, with the repository enrolled via [johnsyweb/github-infra](https://github.com/johnsyweb/github-infra). Renovate updates npm and GitHub Actions, then merges once every check is green.
 
