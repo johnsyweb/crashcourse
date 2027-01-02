@@ -255,7 +255,7 @@ Contains static assets such as icons for markers used in the map visualization.
 
 ## Licence
 
-MIT
+[MIT](LICENSE)
 
 ## Dependency audit
 
