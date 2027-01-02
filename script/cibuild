@@ -8,5 +8,6 @@ cd "$root/.."
 export PUPPETEER_SKIP_DOWNLOAD=true
 "$root/ci-install"
 "$root/audit"
+"$root/todos"
 "$root/check"
 aube run build
